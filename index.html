@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Feedback Form</title>
+
+    <!-- Font Awesome for icons & stars -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2><i class="fa-solid fa-graduation-cap"></i> College Feedback Form</h2>
+
+    <form id="feedbackForm">
+
+        <!-- Name -->
+        <div class="input-group">
+            <i class="fa fa-user"></i>
+            <input type="text" id="name" placeholder="Student Name">
+        </div>
+        <small class="error" id="nameError"></small>
+
+        <!-- Email -->
+        <div class="input-group">
+            <i class="fa fa-envelope"></i>
+            <input type="email" id="email" placeholder="Email Address">
+        </div>
+        <small class="error" id="emailError"></small>
+
+        <!-- Department -->
+        <div class="input-group">
+            <i class="fa fa-building"></i>
+            <input type="text" id="department" placeholder="Department">
+        </div>
+        <small class="error" id="deptError"></small>
+
+        <!-- Star Rating -->
+        <label>Overall Rating</label>
+        <div class="stars">
+            <i class="fa fa-star" data-value="1"></i>
+            <i class="fa fa-star" data-value="2"></i>
+            <i class="fa fa-star" data-value="3"></i>
+            <i class="fa fa-star" data-value="4"></i>
+            <i class="fa fa-star" data-value="5"></i>
+        </div>
+        <small class="error" id="ratingError"></small>
+
+        <!-- Checkboxes -->
+        <label>What do you like?</label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" value="Teaching"> Teaching</label>
+            <label><input type="checkbox" value="Infrastructure"> Infrastructure</label>
+            <label><input type="checkbox" value="Library"> Library</label>
+            <label><input type="checkbox" value="Campus"> Campus</label>
+        </div>
+        <small class="error" id="likeError"></small>
+
+        <!-- Feedback -->
+        <label>Additional Feedback</label>
+        <textarea id="message" maxlength="300" placeholder="Write your feedback..."></textarea>
+        <div class="counter"><span id="charCount">0</span>/300</div>
+
+        <label>Suggestions / Issues</label>
+
+        <div class="todo-box">
+            <input type="text" id="taskInput" placeholder="Enter a suggestion">
+            <button type="button" id="addTask">Add</button>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <div id="successMessage">
+        <h3>🎉 Thank you for your feedback!</h3>
+        <p>Your response has been submitted successfully.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
